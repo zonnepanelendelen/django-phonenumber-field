@@ -1,7 +1,7 @@
 from django.conf import settings
 from django.core import checks
 from django.db import models
-from django.utils.encoding import force_text
+from django.utils.encoding import force_str as force_text
 from django.utils.translation import gettext_lazy as _
 
 from phonenumber_field import formfields
